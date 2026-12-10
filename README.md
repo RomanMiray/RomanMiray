@@ -1,6 +1,4 @@
-<p align="center">
-# Hey, I'm Roman Miray 👋
-</p>
+<h1 align="center">Hey, I'm Roman Miray 👋</h1>
 
 <p align="center">
   <b>Software developer passionate about building things and understanding how they work.</b><br/>
