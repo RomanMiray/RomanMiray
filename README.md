@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Tanner Davison 👋</h1>
+<h1 align="center">Hey, I'm Roman Miray 👋</h1>
 <!--
 **RomanMiray/RomanMiray** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
