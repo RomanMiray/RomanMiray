@@ -42,7 +42,7 @@ My interests span multiple areas of development, including web development, appl
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,cs,cpp,rust,html,css&perline=8" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,cs,cpp,rust&perline=8" alt="Programming languages" />
 </p>
 
 ---
